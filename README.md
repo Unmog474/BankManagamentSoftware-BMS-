@@ -1,1 +1,1 @@
-This was a school project, because I had to make a final project for WinForms. It is a semi-shit blend of Claude Code and my own hard work that worked long and well enough for me to get an A. Apparently this was somehow good enough that I was told to put it on GitHub, so here it is in all of its glory.
+There aint much to put here its a project that was just decent enough to pass thats it.
